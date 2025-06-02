@@ -1,0 +1,91 @@
+---
+layout: default
+title: 404 - Seite nicht gefunden
+permalink: /404.html
+---
+
+<div class="error-container">
+  <div class="terminal-window">
+    <div class="terminal-header">
+      <span class="terminal-button"></span>
+      <span class="terminal-button"></span>
+      <span class="terminal-button"></span>
+      <span class="terminal-title">SYSTEMFEHLER</span>
+    </div>
+    <div class="terminal-content">
+      <h1 class="error-code">ERROR 404</h1>
+      <div class="error-message">
+        <p>VERBINDUNGSFEHLER: DATEI NICHT GEFUNDEN</p>
+        <p>Die angeforderte Datei konnte nicht im System gefunden werden.</p>
+        <p>Mögliche Ursachen:</p>
+        <ul>
+          <li>Falsche Koordinaten eingegeben</li>
+          <li>Zugriffsberechtigungen unzureichend</li>
+          <li>Datei wurde verschoben oder gelöscht</li>
+          <li>Quantenfluktuationen im Subraum-Transmitter</li>
+        </ul>
+        <p>Kehren Sie zur <a href="{{ '/' | relative_url }}">Hauptzentrale</a> zurück und versuchen Sie es erneut.</p>
+        <p class="error-code-line">// SYSTEM_REDIRECT("MAIN_HUB");</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+  .error-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 70vh;
+  }
+  
+  .error-code {
+    font-size: 3rem;
+    color: #ff3366;
+    text-align: center;
+    margin-bottom: 2rem;
+    text-shadow: 0 0 10px #ff3366;
+    animation: glitch 1s infinite alternate;
+  }
+  
+  @keyframes glitch {
+    0% {
+      text-shadow: 0.05em 0 0 #00ffcc, -0.05em -0.025em 0 #ff00ff;
+    }
+    25% {
+      text-shadow: -0.05em -0.025em 0 #00ffcc, 0.025em 0.025em 0 #ff00ff;
+    }
+    50% {
+      text-shadow: 0.025em 0.05em 0 #00ffcc, -0.05em -0.05em 0 #ff00ff;
+    }
+    75% {
+      text-shadow: -0.05em -0.05em 0 #00ffcc, -0.025em 0.05em 0 #ff00ff;
+    }
+    100% {
+      text-shadow: -0.025em 0 0 #00ffcc, 0.05em -0.025em 0 #ff00ff;
+    }
+  }
+  
+  .error-message {
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+  
+  .error-message p {
+    margin-bottom: 1rem;
+  }
+  
+  .error-message ul {
+    text-align: left;
+    display: inline-block;
+    margin: 1rem 0;
+  }
+  
+  .error-code-line {
+    font-family: 'Share Tech Mono', monospace;
+    color: #00ffcc;
+    margin-top: 2rem;
+    font-size: 1.2rem;
+  }
+</style>

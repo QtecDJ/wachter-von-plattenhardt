@@ -1,0 +1,36 @@
+title: Wächter von Plattenhardt
+description: Eine interaktive Geocaching-Mission
+baseurl: ""
+url: "" # Replace with your GitHub Pages URL when deployed
+
+# Build settings
+markdown: kramdown
+permalink: pretty
+plugins:
+  - jekyll-feed
+
+# Staticman settings
+staticman:
+  branch: "main" # Branch to use for processing comments
+  commitMessage: "Neue Nachricht von {fields.teamname}"
+  filename: "comment-{@timestamp}"
+  format: "yaml"
+  moderation: true
+  path: "_data/comments"
+  requiredFields: ["teamname", "message"]
+
+# reCaptcha Settings (optional, for spam protection)
+# Replace these with your own from https://www.google.com/recaptcha
+reCaptcha:
+  siteKey: "YOUR_SITE_KEY"
+  secret: "YOUR_SECRET_KEY"
+
+# Exclude from processing
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/

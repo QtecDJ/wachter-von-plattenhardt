@@ -1,0 +1,23 @@
+<div class="message-form">
+  <h3 class="form-title">NACHRICHT SENDEN</h3>
+  <form method="POST" action="https://api.staticman.net/v3/entry/github/YOUR_GITHUB_USERNAME/wachter-von-plattenhardt/main/comments">
+    <input name="options[redirect]" type="hidden" value="{{ site.url }}{{ site.baseurl }}">
+    <input name="options[slug]" type="hidden" value="{{ page.slug }}">
+    <input name="options[reCaptcha][siteKey]" type="hidden" value="{{ site.reCaptcha.siteKey }}">
+    <input name="options[reCaptcha][secret]" type="hidden" value="{{ site.reCaptcha.secret }}">
+    
+    <div class="form-group">
+      <label for="teamname">Teamname:</label>
+      <input type="text" name="fields[teamname]" id="teamname" required placeholder="Geben Sie Ihren Teamnamen ein">
+    </div>
+    
+    <div class="form-group">
+      <label for="message">Nachricht:</label>
+      <textarea name="fields[message]" id="message" required placeholder="Ihre Nachricht an die Kontrollzentrale"></textarea>
+    </div>
+    
+    <button type="submit" class="submit-button">
+      <span class="button-text">ÜBERMITTELN</span>
+    </button>
+  </form>
+</div>

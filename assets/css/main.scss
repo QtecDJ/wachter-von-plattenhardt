@@ -1,0 +1,425 @@
+---
+---
+
+/* Main Styles */
+:root {
+  --primary-color: #00ffcc;
+  --secondary-color: #33ccff;
+  --accent-color: #ff00ff;
+  --background-color: #0a0a1a;
+  --text-color: #e0e0e0;
+  --terminal-background: rgba(0, 20, 40, 0.8);
+  --terminal-border: rgba(0, 255, 255, 0.5);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Share Tech Mono', monospace;
+  background-color: var(--background-color);
+  color: var(--text-color);
+  line-height: 1.6;
+  background-image: 
+    radial-gradient(circle at 50% 50%, rgba(0, 100, 200, 0.1), transparent 60%),
+    linear-gradient(rgba(0, 0, 20, 0.95), rgba(0, 0, 20, 0.95)),
+    url('/assets/images/circuit-background.svg');
+  background-attachment: fixed;
+  background-size: cover;
+  overflow-x: hidden;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Orbitron', sans-serif;
+  font-weight: 700;
+  color: var(--primary-color);
+  letter-spacing: 1px;
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+}
+
+a {
+  color: var(--secondary-color);
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+a:hover {
+  color: var(--primary-color);
+  text-shadow: 0 0 10px var(--primary-color);
+}
+
+/* Header */
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 0;
+  border-bottom: 2px solid var(--primary-color);
+  margin-bottom: 2rem;
+}
+
+.logo h1 {
+  font-size: 1.8rem;
+  margin-bottom: 0;
+  text-shadow: 0 0 10px var(--primary-color);
+}
+
+.main-nav ul {
+  display: flex;
+  list-style: none;
+}
+
+.main-nav li:not(:last-child) {
+  margin-right: 1.5rem;
+}
+
+.nav-link {
+  font-family: 'Orbitron', sans-serif;
+  font-weight: 500;
+  text-transform: uppercase;
+  padding: 0.5rem;
+  border: 1px solid transparent;
+}
+
+.nav-link:hover {
+  border: 1px solid var(--secondary-color);
+  box-shadow: 0 0 10px var(--secondary-color);
+}
+
+/* Home Page */
+.home-container {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+.intro-section {
+  margin-bottom: 2rem;
+}
+
+.terminal-window {
+  background-color: var(--terminal-background);
+  border: 2px solid var(--terminal-border);
+  border-radius: 8px;
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.3);
+  overflow: hidden;
+  margin-bottom: 2rem;
+}
+
+.terminal-header {
+  background-color: rgba(30, 30, 50, 0.8);
+  padding: 0.5rem;
+  display: flex;
+  align-items: center;
+}
+
+.terminal-button {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  margin-right: 8px;
+  background-color: #ff5f57;
+}
+
+.terminal-button:nth-child(2) {
+  background-color: #febc2e;
+}
+
+.terminal-button:nth-child(3) {
+  background-color: #28c840;
+}
+
+.terminal-title {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 0.8rem;
+  color: var(--primary-color);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.terminal-content {
+  padding: 1.5rem;
+  max-height: 500px;
+  overflow-y: auto;
+}
+
+.typing-effect {
+  border-right: 0.15em solid var(--primary-color);
+  animation: typing 4s steps(40, end), blink-caret 0.75s step-end infinite;
+  overflow: hidden;
+}
+
+@keyframes typing {
+  from { width: 0 }
+  to { width: 100% }
+}
+
+@keyframes blink-caret {
+  from, to { border-color: transparent }
+  50% { border-color: var(--primary-color) }
+}
+
+.mission-control {
+  text-align: center;
+  margin: 2rem 0;
+}
+
+.control-panel {
+  display: inline-block;
+  padding: 1rem;
+  background-color: rgba(0, 0, 0, 0.5);
+  border: 2px solid var(--accent-color);
+  border-radius: 8px;
+  box-shadow: 0 0 15px var(--accent-color);
+}
+
+.start-button {
+  display: inline-block;
+  padding: 1rem 2rem;
+  background: linear-gradient(to right, var(--primary-color), var(--secondary-color));
+  color: var(--background-color);
+  font-family: 'Orbitron', sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.start-button:before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to right, transparent, rgba(255, 255, 255, 0.3), transparent);
+  transition: all 0.5s ease;
+}
+
+.start-button:hover:before {
+  left: 100%;
+}
+
+.start-button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px var(--primary-color);
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 2rem;
+  border-bottom: 2px solid var(--secondary-color);
+  padding-bottom: 0.5rem;
+}
+
+/* Communication Section */
+.communication-section {
+  margin-top: 3rem;
+}
+
+.message-form, .message-list {
+  background-color: var(--terminal-background);
+  border: 2px solid var(--terminal-border);
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.form-title, .list-title {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: var(--secondary-color);
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: var(--primary-color);
+}
+
+.form-group input, .form-group textarea {
+  width: 100%;
+  padding: 0.8rem;
+  background-color: rgba(0, 0, 0, 0.5);
+  border: 1px solid var(--secondary-color);
+  border-radius: 4px;
+  color: var(--text-color);
+  font-family: 'Share Tech Mono', monospace;
+}
+
+.form-group textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.submit-button {
+  display: block;
+  width: 100%;
+  padding: 1rem;
+  background: linear-gradient(to right, var(--secondary-color), var(--accent-color));
+  color: white;
+  font-family: 'Orbitron', sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.submit-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 15px var(--accent-color);
+}
+
+.messages {
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.message {
+  background-color: rgba(0, 0, 0, 0.3);
+  border-left: 4px solid var(--secondary-color);
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border-radius: 4px;
+}
+
+.message-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+  color: var(--primary-color);
+}
+
+.message-team {
+  font-weight: bold;
+}
+
+.message-date {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.message-body {
+  line-height: 1.5;
+}
+
+.no-messages {
+  text-align: center;
+  color: rgba(255, 255, 255, 0.6);
+  padding: 2rem 0;
+}
+
+/* Mission Pages */
+.mission-container {
+  background-color: var(--terminal-background);
+  border: 2px solid var(--terminal-border);
+  border-radius: 8px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+}
+
+.mission-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  border-bottom: 2px solid var(--secondary-color);
+  padding-bottom: 1rem;
+}
+
+.mission-title {
+  margin-bottom: 0;
+}
+
+.mission-status {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 0.9rem;
+}
+
+.status-active {
+  color: #00ff00;
+}
+
+.mission-content {
+  margin-bottom: 2rem;
+}
+
+.mission-navigation {
+  text-align: center;
+  margin-top: 2rem;
+}
+
+.nav-button {
+  display: inline-block;
+  padding: 0.8rem 1.5rem;
+  background: linear-gradient(to right, var(--secondary-color), var(--primary-color));
+  color: var(--background-color);
+  font-family: 'Orbitron', sans-serif;
+  font-weight: 700;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.nav-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 15px var(--primary-color);
+}
+
+/* Footer */
+.site-footer {
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+  border-top: 2px solid var(--primary-color);
+  text-align: center;
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .site-header {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .logo {
+    margin-bottom: 1rem;
+  }
+  
+  .main-nav ul {
+    justify-content: center;
+  }
+  
+  .mission-header {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .mission-status {
+    margin-top: 0.5rem;
+  }
+}

@@ -1,0 +1,35 @@
+---
+layout: default
+---
+
+<div class="home-container">
+  <section class="intro-section">
+    <div class="terminal-window">
+      <div class="terminal-header">
+        <span class="terminal-button"></span>
+        <span class="terminal-button"></span>
+        <span class="terminal-button"></span>
+        <span class="terminal-title">GESICHERTE VERBINDUNG</span>
+      </div>
+      <div class="terminal-content">
+        <div class="typing-effect">
+          {{ content }}
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <section class="mission-control">
+    <div class="control-panel">
+      <a href="{{ '/mission/' | relative_url }}" class="start-button">
+        <span class="button-text">MISSION STARTEN</span>
+      </a>
+    </div>
+  </section>
+  
+  <section class="communication-section">
+    <h2 class="section-title">KOMMUNIKATION</h2>
+    {% include message_form.html %}
+    {% include message_list.html %}
+  </section>
+</div>

@@ -1,0 +1,24 @@
+<div class="message-list">
+  <h3 class="list-title">EMPFANGENE NACHRICHTEN</h3>
+  
+  <div class="messages">
+    {% if site.data.comments %}
+      {% assign comments = site.data.comments | sort: 'date' | reverse %}
+      {% for comment in comments %}
+        <div class="message">
+          <div class="message-header">
+            <span class="message-team">{{ comment.teamname }}</span>
+            <span class="message-date">{{ comment.date | date: "%d.%m.%Y, %H:%M" }}</span>
+          </div>
+          <div class="message-body">
+            {{ comment.message }}
+          </div>
+        </div>
+      {% endfor %}
+    {% else %}
+      <div class="no-messages">
+        <p>Keine Nachrichten gefunden. Seien Sie das erste Team, das kommuniziert!</p>
+      </div>
+    {% endif %}
+  </div>
+</div>

@@ -1,0 +1,20 @@
+---
+layout: default
+---
+
+<div class="mission-container">
+  <div class="mission-header">
+    <h2 class="mission-title">{{ page.title }}</h2>
+    <div class="mission-status">Status: <span class="status-active">AKTIV</span></div>
+  </div>
+  
+  <div class="mission-content">
+    {{ content }}
+  </div>
+  
+  {% if page.next_station %}
+  <div class="mission-navigation">
+    <a href="{{ page.next_station | relative_url }}" class="nav-button">WEITER ZUR NÄCHSTEN STATION</a>
+  </div>
+  {% endif %}
+</div>

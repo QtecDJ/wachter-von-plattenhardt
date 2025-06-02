@@ -1,0 +1,111 @@
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
+  <rect width="800" height="800" fill="#061020" />
+  
+  <!-- Circuit pattern background -->
+  <g stroke="#0066cc" stroke-width="1" opacity="0.2">
+    <!-- Horizontal lines -->
+    <line x1="0" y1="100" x2="800" y2="100" />
+    <line x1="0" y1="200" x2="800" y2="200" />
+    <line x1="0" y1="300" x2="800" y2="300" />
+    <line x1="0" y1="400" x2="800" y2="400" />
+    <line x1="0" y1="500" x2="800" y2="500" />
+    <line x1="0" y1="600" x2="800" y2="600" />
+    <line x1="0" y1="700" x2="800" y2="700" />
+    
+    <!-- Vertical lines -->
+    <line x1="100" y1="0" x2="100" y2="800" />
+    <line x1="200" y1="0" x2="200" y2="800" />
+    <line x1="300" y1="0" x2="300" y2="800" />
+    <line x1="400" y1="0" x2="400" y2="800" />
+    <line x1="500" y1="0" x2="500" y2="800" />
+    <line x1="600" y1="0" x2="600" y2="800" />
+    <line x1="700" y1="0" x2="700" y2="800" />
+  </g>
+  
+  <!-- Circuit elements -->
+  <g stroke="#00ccff" stroke-width="2" fill="none">
+    <!-- Circuit patterns -->
+    <path d="M 50,50 L 150,50 L 150,150 L 250,150 L 250,250 L 350,250 L 350,150 L 450,150 L 450,50 L 550,50 L 550,150 L 650,150 L 650,250 L 750,250" />
+    <path d="M 50,350 L 150,350 L 150,450 L 250,450 L 250,550 L 350,550 L 350,450 L 450,450 L 450,350 L 550,350 L 550,450 L 650,450 L 650,550 L 750,550" />
+    <path d="M 50,650 L 150,650 L 150,750 L 250,750 L 250,650 L 350,650 L 350,750 L 450,750 L 450,650 L 550,650 L 550,750 L 650,750 L 650,650 L 750,650" />
+    
+    <!-- Vertical connections -->
+    <path d="M 150,50 L 150,350" />
+    <path d="M 350,250 L 350,550" />
+    <path d="M 550,50 L 550,650" />
+    <path d="M 250,150 L 250,450" />
+    <path d="M 450,150 L 450,750" />
+    <path d="M 650,250 L 650,550" />
+  </g>
+  
+  <!-- Nodes/connection points -->
+  <g fill="#00ffcc">
+    <circle cx="150" cy="50" r="4" />
+    <circle cx="150" cy="150" r="4" />
+    <circle cx="150" cy="350" r="4" />
+    <circle cx="150" cy="450" r="4" />
+    <circle cx="150" cy="650" r="4" />
+    <circle cx="150" cy="750" r="4" />
+    
+    <circle cx="250" cy="150" r="4" />
+    <circle cx="250" cy="250" r="4" />
+    <circle cx="250" cy="450" r="4" />
+    <circle cx="250" cy="550" r="4" />
+    <circle cx="250" cy="650" r="4" />
+    <circle cx="250" cy="750" r="4" />
+    
+    <circle cx="350" cy="250" r="4" />
+    <circle cx="350" cy="150" r="4" />
+    <circle cx="350" cy="450" r="4" />
+    <circle cx="350" cy="550" r="4" />
+    <circle cx="350" cy="650" r="4" />
+    <circle cx="350" cy="750" r="4" />
+    
+    <circle cx="450" cy="150" r="4" />
+    <circle cx="450" cy="50" r="4" />
+    <circle cx="450" cy="350" r="4" />
+    <circle cx="450" cy="450" r="4" />
+    <circle cx="450" cy="650" r="4" />
+    <circle cx="450" cy="750" r="4" />
+    
+    <circle cx="550" cy="50" r="4" />
+    <circle cx="550" cy="150" r="4" />
+    <circle cx="550" cy="350" r="4" />
+    <circle cx="550" cy="450" r="4" />
+    <circle cx="550" cy="650" r="4" />
+    <circle cx="550" cy="750" r="4" />
+    
+    <circle cx="650" cy="150" r="4" />
+    <circle cx="650" cy="250" r="4" />
+    <circle cx="650" cy="450" r="4" />
+    <circle cx="650" cy="550" r="4" />
+    <circle cx="650" cy="650" r="4" />
+    <circle cx="650" cy="750" r="4" />
+  </g>
+  
+  <!-- Glowing elements -->
+  <g>
+    <!-- Pulsing dots -->
+    <circle cx="150" cy="150" r="6" fill="#00ffcc" opacity="0.8">
+      <animate attributeName="opacity" values="0.2;0.8;0.2" dur="4s" repeatCount="indefinite" />
+      <animate attributeName="r" values="4;6;4" dur="4s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="350" cy="350" r="6" fill="#00ffcc" opacity="0.8">
+      <animate attributeName="opacity" values="0.2;0.8;0.2" dur="3s" repeatCount="indefinite" />
+      <animate attributeName="r" values="4;6;4" dur="3s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="550" cy="550" r="6" fill="#00ffcc" opacity="0.8">
+      <animate attributeName="opacity" values="0.2;0.8;0.2" dur="5s" repeatCount="indefinite" />
+      <animate attributeName="r" values="4;6;4" dur="5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="650" cy="250" r="6" fill="#00ffcc" opacity="0.8">
+      <animate attributeName="opacity" values="0.2;0.8;0.2" dur="4.5s" repeatCount="indefinite" />
+      <animate attributeName="r" values="4;6;4" dur="4.5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="250" cy="650" r="6" fill="#00ffcc" opacity="0.8">
+      <animate attributeName="opacity" values="0.2;0.8;0.2" dur="3.5s" repeatCount="indefinite" />
+      <animate attributeName="r" values="4;6;4" dur="3.5s" repeatCount="indefinite" />
+    </circle>
+  </g>
+</svg>
