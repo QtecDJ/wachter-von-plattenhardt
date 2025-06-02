@@ -11,7 +11,7 @@ cd /Users/q-tec/Documents/Qtec/GeoCach
 git init
 git add .
 git commit -m "Initial commit"
-git remote add origin https://github.com/YOUR_GITHUB_USERNAME/wachter-von-plattenhardt.git
+git remote add origin https://github.com/QtecDJ/wachter-von-plattenhardt.git
 git push -u origin main
 ```
 
@@ -34,9 +34,9 @@ To enable the message functionality, you need to configure Staticman:
 To create QR codes for your physical geocaching stations:
 
 1. Once your GitHub Pages site is published, get the URLs for each station page:
-   - `https://YOUR_GITHUB_USERNAME.github.io/wachter-von-plattenhardt/mission/station-1`
-   - `https://YOUR_GITHUB_USERNAME.github.io/wachter-von-plattenhardt/mission/station-2`
-   - `https://YOUR_GITHUB_USERNAME.github.io/wachter-von-plattenhardt/mission/station-3`
+   - `https://QtecDJ.github.io/wachter-von-plattenhardt/mission/station-1`
+   - `https://QtecDJ.github.io/wachter-von-plattenhardt/mission/station-2`
+   - `https://QtecDJ.github.io/wachter-von-plattenhardt/mission/station-3`
 
 2. Use a QR code generator (like qr-code-generator.com) to create QR codes for each URL.
 
