@@ -8,6 +8,12 @@ markdown: kramdown
 permalink: pretty
 plugins:
   - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-seo-tag
+
+# GitHub Pages specific settings
+github_username: QtecDJ
+repository: QtecDJ/wachter-von-plattenhardt
 
 # Staticman settings
 staticman:
